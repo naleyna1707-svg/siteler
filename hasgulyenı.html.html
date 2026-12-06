@@ -1,0 +1,91 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Hasgül Çiçekçilik · Güzelyurt</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f4;--card:#fff;--tx:#251c1e;--mu:#6c5d61;--ac:#a1244a;--on:#fff;--soft:#f6e3e8;--ln:#eadcdf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161213;--card:#211a1c;--tx:#f5eff0;--mu:#b6a8ac;--ac:#f19ab5;--on:#161213;--soft:#33202a;--ln:#352b2e}}
+:root[data-theme="dark"]{--bg:#161213;--card:#211a1c;--tx:#f5eff0;--mu:#b6a8ac;--ac:#f19ab5;--on:#161213;--soft:#33202a;--ln:#352b2e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Georgia,"Times New Roman",serif;padding-bottom:96px}
+h1,h2{font-family:"Playfair Display",Georgia,serif;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.hero{background:linear-gradient(180deg,var(--soft),var(--bg));padding:40px 0 28px;text-align:center}
+.hero svg{width:min(260px,70vw);height:auto;display:block;margin:0 auto 6px}
+.eyebrow{font:700 12px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin:0 0 12px}
+h1{font-size:clamp(38px,10vw,64px);line-height:1.04;color:var(--tx)}
+.lead{font-size:20px;color:var(--mu);margin:12px auto 18px;max-width:30ch}
+.pill{display:inline-block;padding:6px 14px;border:1px solid var(--ln);background:var(--card);border-radius:99px;font:600 14px system-ui,sans-serif}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;background:var(--ac);color:var(--on);text-decoration:none;font:700 15px system-ui,sans-serif}
+.btn.o{background:transparent;color:var(--ac);border:2px solid var(--ac)}
+.btn:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 0}
+.stats div{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px 6px;text-align:center}
+.stats b{display:block;font:700 26px "Playfair Display",Georgia,serif;color:var(--ac)}
+.stats span{font:13px system-ui,sans-serif;color:var(--mu)}
+section{padding:34px 0 0}
+h2{font-size:28px;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:18px}
+.card i{font-style:normal;font-size:30px}.card h3{font:700 17px system-ui,sans-serif;margin:8px 0 4px}.card p{margin:0;color:var(--mu);font-size:15px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.tags span{background:var(--soft);color:var(--ac);padding:6px 14px;border-radius:99px;font:600 14px system-ui,sans-serif}
+dl{margin:0;background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:4px 18px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln)}.row:last-child{border:0}dt{color:var(--mu)}dd{margin:0;font-weight:700;text-align:right}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info a{color:var(--ac);font-weight:700;text-decoration:none}
+footer{margin:40px 0 0;color:var(--mu);font:13px system-ui,sans-serif;text-align:center}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--ln);z-index:5}
+.bar a{flex:1;text-align:center;padding:12px 6px;border-radius:10px;background:var(--ac);color:var(--on);text-decoration:none;font:700 14px system-ui,sans-serif}
+.bar a+a{background:var(--soft);color:var(--ac)}
+button.card{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}button.card:focus-visible{outline:3px solid var(--ac);outline-offset:2px}.go{display:block;margin-top:10px;color:var(--ac);font:700 14px system-ui,sans-serif}
+dialog{border:0;border-radius:18px;padding:18px;width:min(560px,94vw);background:var(--card);color:var(--tx)}dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h2{font-size:22px;margin:0}.dh button{border:0;background:var(--soft);color:var(--ac);border-radius:99px;padding:8px 16px;font:700 14px system-ui,sans-serif;cursor:pointer}
+.gg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ph{aspect-ratio:1;display:grid;place-items:center;align-content:center;background:var(--soft);border-radius:12px;overflow:hidden;font-size:34px;text-align:center}.ph small{display:block;font:13px system-ui,sans-serif;color:var(--mu)}.ph img{width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:no-preference){.hero svg{animation:f 5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-6px)}}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<svg viewBox="0 0 240 240" role="img" aria-label="Gül buketi çizimi"><defs>
+<g id="r"><circle r="46" fill="#d94c75"/><circle r="36" fill="#b3214f"/><circle r="26" fill="#d94c75"/><circle r="15" fill="#b3214f"/><path d="M-9 0a9 9 0 1 1 9 9" fill="none" stroke="#f08aa6" stroke-width="3" stroke-linecap="round"/></g>
+<g id="p"><circle r="46" fill="#f08aa6"/><circle r="35" fill="#e46a8d"/><circle r="24" fill="#f08aa6"/><circle r="13" fill="#e46a8d"/></g>
+<ellipse id="l" rx="9" ry="26" fill="#3f7d57"/></defs>
+<path d="M120 235V120M120 235 66 132M120 235l54-104" stroke="#3f7d57" stroke-width="5" fill="none" stroke-linecap="round"/>
+<use href="#l" transform="translate(96 190) rotate(-48)"/><use href="#l" transform="translate(146 190) rotate(48)"/><use href="#l" transform="translate(120 160) rotate(8)" opacity=".8"/>
+<use href="#p" transform="translate(62 128) scale(.64)"/><use href="#p" transform="translate(178 126) scale(.64)"/>
+<use href="#r" transform="translate(120 88) scale(.95)"/>
+<circle cx="30" cy="70" r="5" fill="#f08aa6"/><circle cx="212" cy="62" r="4" fill="#d94c75"/><circle cx="200" cy="30" r="3" fill="#f08aa6"/>
+</svg>
+<p class="eyebrow">Güzelyurt · 2007’den beri</p>
+<h1>Hasgül Çiçekçilik</h1>
+<p class="lead">Hollanda’dan taze kesme çiçekler, saksı bitkileri ve hayalinizdeki etkinlik dekorasyonu.</p>
+<span class="pill">★ 4.9 · Google Haritalar’da 9 yorum</span>
+<div class="btns"><a class="btn" href="https://wa.me/905338622109" target="_blank" rel="noopener">WhatsApp’tan yazın</a><a class="btn o" href="tel:+903927144436">Hemen ara</a></div>
+<div class="stats"><div><b>2007</b><span>kuruluş yılı</span></div><div><b>2012</b><span>etkinlik dekorasyonu</span></div><div><b>4.9★</b><span>müşteri puanı</span></div></div>
+</div></header>
+<main class="wrap">
+<section><h2>Neler sunuyoruz</h2><div class="cards">
+<button class="card" data-k="kesme" data-e="🌹" data-t="Taze kesme çiçek"><i>🌹</i><h3>Taze kesme çiçek</h3><p>Hollanda’dan getirilen çiçeklerle özenle hazırlanan buketler.</p><span class="go">Fotoğrafları gör →</span></button>
+<button class="card" data-k="saksi" data-e="🪴" data-t="Saksı bitkileri"><i>🪴</i><h3>Saksı bitkileri</h3><p>İç ve dış mekân için geniş saksı bitkisi seçeneği.</p><span class="go">Fotoğrafları gör →</span></button>
+<button class="card" data-k="etkinlik" data-e="💐" data-t="Etkinlik dekorasyonu"><i>💐</i><h3>Etkinlik dekorasyonu</h3><p>2012’den beri adanın her yerinde kurulum yapıyoruz.</p><span class="go">Fotoğrafları gör →</span></button>
+<button class="card" data-k="teslimat" data-e="🚚" data-t="Teslimat"><i>🚚</i><h3>Teslimat</h3><p>Sevdiklerinize çiçeği biz ulaştırıyoruz.</p><span class="go">Fotoğrafları gör →</span></button></div>
+<div class="tags"><span>Düğün</span><span>Nişan</span><span>Sünnet</span><span>Doğum günü</span></div></section>
+<section><h2>Çalışma saatleri</h2><dl><div class="row"><dt>Pazartesi, Salı</dt><dd>09.00–20.00</dd></div><div class="row"><dt>Çarşamba</dt><dd>Lütfen arayın</dd></div><div class="row"><dt>Perşembe–Cumartesi</dt><dd>09.00–20.00</dd></div></dl></section>
+<section><h2>Bize ulaşın</h2><div class="info">
+<div class="card"><h3>Adres</h3><p>Şehit Münür Dilaver Sokak, Güzelyurt</p><p style="margin-top:8px"><a href="https://maps.google.com/maps?cid=1927527392944189030" target="_blank" rel="noopener">Yol tarifi al →</a></p></div>
+<div class="card"><h3>Telefon</h3><p><a href="tel:+903927144436">0392 714 44 36</a></p><p style="margin-top:8px">Kredi kartı, banka kartı ve NFC ile ödeme kabul ediyoruz.</p></div></div></section>
+<footer>Bu sayfa örnek taslaktır; bilgiler Google Haritalar’dan alınmıştır.</footer>
+</main>
+<nav class="bar" aria-label="Hızlı iletişim"><a href="tel:+903927144436">Ara</a><a href="https://wa.me/905338622109" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.google.com/maps?cid=1927527392944189030" target="_blank" rel="noopener">Yol tarifi</a></nav>
+<dialog id="gal"><div class="dh"><h2 id="gt"></h2><button id="gc" type="button">Kapat</button></div><div class="gg" id="gg"></div></dialog>
+<script>
+const D=document.getElementById('gal'),G=document.getElementById('gg'),T=document.getElementById('gt');
+document.querySelectorAll('button.card').forEach(b=>b.addEventListener('click',()=>{
+ const k=b.dataset.k,e=b.dataset.e;T.textContent=b.dataset.t;G.textContent='';
+ for(let i=1;i<=4;i++){const w=document.createElement('div');w.className='ph';
+  w.innerHTML=e+'<small>Fotoğraf eklenecek</small>';
+  const im=new Image();im.alt=b.dataset.t+' '+i;
+  im.onload=()=>{w.textContent='';w.append(im)};
+  im.src='hasgul-foto/'+k+i+'.jpg';G.append(w)}
+ D.showModal()}));
+document.getElementById('gc').onclick=()=>D.close();
+D.addEventListener('click',ev=>{if(ev.target===D)D.close()});
+</script>
+</body></html>
